@@ -6,6 +6,7 @@ Currently rovo89 is [providing xposed](http://dl-xda.xposed.info/framework/) for
 Additionally we need to set the xposedminversion to 88 in the AndroidManifest.xml to ensure the right xposed version for Nougat. 
 
  --> min SDK Version: 21
+
  --> target SDK version: 25
 
 ## Baseline [original xprivacy](https://github.com/M66B/XPrivacy)
