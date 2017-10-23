@@ -1,4 +1,4 @@
-# Android API Difference
+# Android API thing related to xprivacy
 
 ## Baseline [original xprivacy](https://github.com/M66B/XPrivacy)
 According to the [documentation](https://github.com/M66B/XPrivacy#features) of the original xprivacy, it should work with the Android versions 4.0.3 - 6.0.1 aka Ice Cream Sandwich, Jelly Bean, KitKat, Lollipop, Marshmallow. This **could** mean that the API levels 15 to 23 are already covered by the original xposed hooks.
