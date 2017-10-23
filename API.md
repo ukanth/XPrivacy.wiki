@@ -1,7 +1,7 @@
 # Android API informations related to xprivacy
 
 ## API Level limitations coming from xposed
-Currently rovo89 is (providing xposed)[http://dl-xda.xposed.info/framework/] for the API levels 21 to 25.
+Currently rovo89 is [providing xposed](http://dl-xda.xposed.info/framework/) for the API levels 21 to 25.
 
 Additionally we need to set the xposedminversion to 88 in the AndroidManifest.xml to ensure the right xposed version for Nougat. 
  --> min SDK Version: 21
