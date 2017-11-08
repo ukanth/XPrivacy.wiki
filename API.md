@@ -10,32 +10,38 @@ Additionally we need to set the xposedminversion to 88 in the AndroidManifest.xm
  --> target SDK version: 25
 
 ## Baseline [original xprivacy](https://github.com/M66B/XPrivacy)
-According to the [documentation](https://github.com/M66B/XPrivacy#features) of the original xprivacy, it should work with the Android versions 4.0.3 - 6.0.1 aka Ice Cream Sandwich, Jelly Bean, KitKat, Lollipop, Marshmallow. This **could** mean that the API levels 15 to 23 are already covered by the original xposed hooks.
-**Needs to be clarified directly with M66B.**
+According to the [documentation](https://github.com/M66B/XPrivacy#features) of the original xprivacy, it should work with the Android versions 4.0.3 - 6.0.1 aka Ice Cream Sandwich, Jelly Bean, KitKat, Lollipop, Marshmallow. 
+
+Lollipop was the last version [XPrivacy](https://github.com/ukanth/XPrivacy/issues/1) was really updated for.
 
 ## API changes from 15 to 16 , ICS to Jelly Bean, 4.0.3 to 4.1.2
 [List of changes](https://developer.android.com/sdk/api_diff/16/changes.html)
 
-Hooks to be removed from xprivacy (because API is not longer maintained by rovo89 and the xprivay fork):
-low prio
+Added:
+
+[NsdManager](https://developer.android.com/reference/android/net/nsd/NsdManager.html) could be used to find other devices at the same network offering a certain service.
 
 ## API changes from 16 to 17 , inside Jelly Bean, 4.1.2 to 4.2.2
 [List of changes](https://developer.android.com/sdk/api_diff/17/changes.html)
 
-Hooks to be removed from xprivacy:
-low prio
+Nothing relevant added.
 
 ## API changes from 17 to 18 , inside Jelly Bean, 4.2.2 to 4.3.1
 [List of changes](https://developer.android.com/sdk/api_diff/18/changes.html)
 
-Hooks to be removed from xprivacy:
-low prio
+Added:
+
+**android.hardware.location** Package, but there is no Google documentation. Just found [this](https://developer.xamarin.com/api/namespace/Android.Hardware.Location/#Android.Hardware.Location_Namespace) here.
 
 ## API changes from 18 to 19 , Jelly Bean to KitKat, 4.3.1 to 4.4.4
 [List of changes](https://developer.android.com/sdk/api_diff/19/changes.html)
 
-Hooks to be removed from xprivacy:
-low prio
+Added:
+
+[**android.nfc.cardemulation**](https://developer.android.com/reference/android/nfc/cardemulation/package-summary.html) This allows any Android application to emulate a card and talk directly to the NFC reader.
+
+--> Maybe XnfcAdapter.java needs to extended.
+
 
 ## API changes from 19 to 20 , KitKat Wear, 4.4.4 to 4.4W
 [List of changes](https://developer.android.com/sdk/api_diff/20/changes.html)
