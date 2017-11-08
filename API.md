@@ -71,6 +71,9 @@ Added:
 ## API changes from 21 to 22 , inside Lollipop, 5.0.2 to 5.1.1
 [List of changes](https://developer.android.com/sdk/api_diff/22/changes.html)
 
+Added:
+
+[**android.service.carrier**](https://developer.android.com/reference/android/service/carrier/package-summary.html) android.service.carrier.CarrierMessagingService A service that receives calls from the system when new SMS and MMS are sent or received.
 
 ## API changes from 22 to 23 , Lollipop to Marshmallow, 5.1.1 to 6.0.1
 [List of changes](https://developer.android.com/sdk/api_diff/23/changes.html)
@@ -84,7 +87,7 @@ Hooks to be added to xprivacy:
 ## API changes from 24 to 25 , inside Nougat, 7.0 to 7.1.2
 [List of changes](https://developer.android.com/sdk/api_diff/25/changes.html)
 
-Hooks to be added to xprivacy:
+Nothing added, just changes on existing elements.
 
 ## API changes from 25 to 26 , Nougat to Oreo, 7.1.2 to 8.0
 [List of changes](https://developer.android.com/sdk/api_diff/26/changes.html)
