@@ -31,7 +31,7 @@ Nothing relevant added.
 
 Added:
 
-**android.hardware.location** Package, but there is no Google documentation. Just found [this](https://developer.xamarin.com/api/namespace/Android.Hardware.Location/#Android.Hardware.Location_Namespace) here.
+**android.hardware.location** Package. There is no Google documentation because it is removed again with SDK21.
 
 ## API changes from 18 to 19 , Jelly Bean to KitKat, 4.3.1 to 4.4.4
 [List of changes](https://developer.android.com/sdk/api_diff/19/changes.html)
@@ -46,24 +46,35 @@ Added:
 ## API changes from 19 to 20 , KitKat Wear, 4.4.4 to 4.4W
 [List of changes](https://developer.android.com/sdk/api_diff/20/changes.html)
 
-Hooks to be removed from xprivacy:
-low prio
+Nothing added, just changes on existing elements.
 
 ## API changes from 20 to 21 , KitKat to Lollipop, 4.4W to 5.0.2
 [List of changes](https://developer.android.com/sdk/api_diff/21/changes.html)
 
-Hooks to be removed from xprivacy:
-low prio
+Removed:
+**android.hardware.location**
+
+Added:
+
+[**android.app.usage**](https://developer.android.com/reference/android/app/usage/package-summary.html)
+
+[**android.hardware.camera2**](https://developer.android.com/reference/android/hardware/camera2/package-summary.html)
+
+[**android.media.projection**](https://developer.android.com/reference/android/media/projection/package-summary.html) A token granting applications the ability to capture screen contents and/or record system audio. 
+
+[**android.service.voice**](https://developer.android.com/reference/android/service/voice/package-summary.html) Is a basic element for voice detection and interaction.
+
+[**android.system**](https://developer.android.com/reference/android/system/package-summary.html) Access to low-level system functionality. Most of these are system calls. Most users will want to use higher-level APIs where available, but this class provides access to the underlying primitives used to implement the higher-level APIs.
+
+[**android.telecom**](https://developer.android.com/reference/android/telecom/package-summary.html) The Android Telecom framework is responsible for managing calls on an Android device.
 
 ## API changes from 21 to 22 , inside Lollipop, 5.0.2 to 5.1.1
 [List of changes](https://developer.android.com/sdk/api_diff/22/changes.html)
 
-Nothing to do.
 
 ## API changes from 22 to 23 , Lollipop to Marshmallow, 5.1.1 to 6.0.1
 [List of changes](https://developer.android.com/sdk/api_diff/23/changes.html)
 
-Nothing to do.
 
 ## API changes from 23 to 24 , Marshmallow to Nougat, 6.0.1 to 7.0
 [List of changes](https://developer.android.com/sdk/api_diff/24/changes.html)
