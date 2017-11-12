@@ -98,4 +98,17 @@ Nothing added, just changes on existing elements.
 ## API changes from 25 to 26 , Nougat to Oreo, 7.1.2 to 8.0
 [List of changes](https://developer.android.com/sdk/api_diff/26/changes.html)
 
-Not yet relevant, there is no xposed for Oreo available.
+Added:
+
+[**android.companion**](https://developer.android.com/reference/android/companion/package-summary.html) On devices running Android 8.0 (API level 26) and higher, you can customize the pairing request dialog when trying to pair with [companion devices](https://developer.android.com/guide/topics/connectivity/companion-device-pairing.html) over Bluetooth, BLE, and Wi-Fi. 
+
+[**android.net.wifi.aware**](https://developer.android.com/reference/android/net/wifi/aware/package-summary.html) Using the Wi-Fi Aware APIs, applications can advertise services, discover peers which are advertising services, and connect to them. Wi-Fi Aware is independent of Wi-Fi infrastructure (i.e. a device may or may not be associated with an AP concurrent to using Wi-Fi Aware). 
+
+[**android.net.wifi.hotspot2**](https://developer.android.com/reference/android/net/wifi/hotspot2/package-summary.html), [**android.net.wifi.hotspot2.omadm**](https://developer.android.com/reference/android/net/wifi/hotspot2/omadm/package-summary.html), [**android.net.wifi.hotspot2.pps**](https://developer.android.com/reference/android/net/wifi/hotspot2/pps/package-summary.html) Are classes for the [hotspot 2.0](https://en.wikipedia.org/wiki/Hotspot_(Wi-Fi)#Hotspot_2.0) infrastructure.
+
+[**android.service.autofill**](https://developer.android.com/reference/android/service/autofill/package-summary.html), [**android.view.autofill**](https://developer.android.com/reference/android/view/autofill/package-summary.html) Are classes for the [Autofill Framework](https://developer.android.com/guide/topics/text/autofill.html)
+.
+## API changes from 26 to 27 , Oreo inside, 8.0 to 8.1
+[List of changes](https://developer.android.com/sdk/api_diff/27/changes.html)
+
+Nothing added, just changes on existing elements.
