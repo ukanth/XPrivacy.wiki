@@ -78,6 +78,13 @@ Added:
 ## API changes from 22 to 23 , Lollipop to Marshmallow, 5.1.1 to 6.0.1
 [List of changes](https://developer.android.com/sdk/api_diff/23/changes.html)
 
+Added:
+
+[**android.hardware.fingerprint**](https://developer.android.com/reference/android/hardware/fingerprint/package-summary.html) A class that coordinates access to the fingerprint hardware.
+
+[**android.service.chooser**](https://developer.android.com/reference/android/service/chooser/package-summary.html) A chooser target represents a specific deep link target into an application exposed for selection by the user. This might be a frequently emailed contact, a recently active group messaging conversation, a folder in a cloud storage app, a collection of related items published on a social media service or any other contextually relevant grouping of target app + relevant metadata.
+
+(**android.os.health**](https://developer.android.com/reference/android/os/health/package-summary.html) The android.os.health package contains a set of classes to provide data to track the system resources of applications. 
 
 ## API changes from 23 to 24 , Marshmallow to Nougat, 6.0.1 to 7.0
 [List of changes](https://developer.android.com/sdk/api_diff/24/changes.html)
