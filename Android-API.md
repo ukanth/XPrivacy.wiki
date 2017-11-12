@@ -40,9 +40,6 @@ Added:
 
 [**android.nfc.cardemulation**](https://developer.android.com/reference/android/nfc/cardemulation/package-summary.html) This allows any Android application to emulate a card and talk directly to the NFC reader.
 
---> Maybe XnfcAdapter.java needs to extended.
-
-
 ## API changes from 19 to 20 , KitKat Wear, 4.4.4 to 4.4W
 [List of changes](https://developer.android.com/sdk/api_diff/20/changes.html)
 
@@ -56,9 +53,9 @@ Removed:
 
 Added:
 
-[**android.app.usage**](https://developer.android.com/reference/android/app/usage/package-summary.html)
+[**android.app.usage**](https://developer.android.com/reference/android/app/usage/package-summary.html) 
 
-[**android.hardware.camera2**](https://developer.android.com/reference/android/hardware/camera2/package-summary.html)
+[**android.hardware.camera2**](https://developer.android.com/reference/android/hardware/camera2/package-summary.html) The android.hardware.camera2 package provides an interface to individual camera devices connected to an Android device. It replaces the deprecated Camera class.
 
 [**android.media.projection**](https://developer.android.com/reference/android/media/projection/package-summary.html) A token granting applications the ability to capture screen contents and/or record system audio. 
 
@@ -84,12 +81,14 @@ Added:
 
 [**android.service.chooser**](https://developer.android.com/reference/android/service/chooser/package-summary.html) A chooser target represents a specific deep link target into an application exposed for selection by the user. This might be a frequently emailed contact, a recently active group messaging conversation, a folder in a cloud storage app, a collection of related items published on a social media service or any other contextually relevant grouping of target app + relevant metadata.
 
-(**android.os.health**](https://developer.android.com/reference/android/os/health/package-summary.html) The android.os.health package contains a set of classes to provide data to track the system resources of applications. 
-
 ## API changes from 23 to 24 , Marshmallow to Nougat, 6.0.1 to 7.0
 [List of changes](https://developer.android.com/sdk/api_diff/24/changes.html)
 
-Hooks to be added to xprivacy:
+Added:
+
+[**android.os.health**](https://developer.android.com/reference/android/os/health/package-summary.html) The android.os.health package contains a set of classes to provide data to track the system resources of applications. 
+
+[**android.service.vr**](https://developer.android.com/reference/android/service/vr/package-summary.html) A service that is bound from the system while running in virtual reality (VR) mode. 
 
 ## API changes from 24 to 25 , inside Nougat, 7.0 to 7.1.2
 [List of changes](https://developer.android.com/sdk/api_diff/25/changes.html)
